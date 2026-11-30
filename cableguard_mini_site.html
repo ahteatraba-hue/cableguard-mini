@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>ادعم فكرة CableGuard Mini</title>
+<style>
+:root{--bg:#0b1220;--panel:#121e31;--muted:#a9b8cc;--text:#f5f8ff;--accent:#79e0c1;--line:#263750}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0%,#193452 0,transparent 35%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;line-height:1.8}
+.wrap{max-width:940px;margin:auto;padding:26px 18px 60px}.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--muted);font-size:14px}
+.logo{font-weight:800;color:var(--accent);letter-spacing:.3px}.hero{padding:58px 0 34px;display:grid;grid-template-columns:1.15fr .85fr;gap:26px;align-items:center}
+.tag{display:inline-block;border:1px solid #397764;color:var(--accent);padding:4px 12px;border-radius:30px;font-size:13px}
+h1{font-size:clamp(32px,6vw,54px);line-height:1.25;margin:16px 0}p{color:var(--muted);margin:8px 0 18px}
+.visual{min-height:250px;border:1px solid var(--line);border-radius:26px;background:linear-gradient(145deg,#1a3048,#101a2b);display:grid;place-items:center;padding:24px}
+.device{width:220px;height:145px;border-radius:30px;background:linear-gradient(145deg,#e9f1f8,#8da5bb);box-shadow:0 24px 55px #0008;position:relative;transform:rotate(-8deg)}
+.device:before{content:"";position:absolute;inset:20px 25px;border:7px solid #334c63;border-radius:18px}
+.device:after{content:"";position:absolute;width:95px;height:15px;background:#263e55;left:62px;top:65px;border-radius:20px}
+.cable{position:absolute;width:130px;height:16px;border:5px solid var(--accent);border-right:0;border-radius:20px 0 0 20px;left:-83px;top:62px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.btn{border:0;border-radius:13px;padding:12px 18px;font-weight:700;background:var(--accent);color:#082019}.btn.secondary{background:transparent;border:1px solid var(--line);color:var(--text)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:20px 0}.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px}.card h3{margin:0 0 8px;font-size:18px}.card p{margin:0;font-size:14px}
+section{margin-top:36px}.section-title{font-size:25px;margin:0 0 12px}.notice{border:1px solid #8b7440;background:#332b19;color:#f7e8bd;padding:17px 19px;border-radius:16px}.steps{display:grid;gap:12px}.step{display:flex;gap:13px;align-items:flex-start;background:var(--panel);border:1px solid var(--line);padding:15px;border-radius:15px}.num{background:#203d4b;color:var(--accent);width:32px;height:32px;border-radius:50%;display:grid;place-items:center;flex:none;font-weight:bold}
+footer{border-top:1px solid var(--line);margin-top:45px;padding-top:20px;color:var(--muted);font-size:13px}
+@media(max-width:700px){.hero{grid-template-columns:1fr;padding-top:38px}.visual{min-height:210px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="nav"><div class="logo">💡 مشروع اختراعي</div><div>صفحة تعريفية للمشروع</div></div>
+  <main>
+    <div class="hero">
+      <div>
+        <span class="tag">فكرة قيد التطوير · النموذج الأولي</span>
+        <h1>ساعدوني أختبر<br><span style="color:var(--accent)">CableGuard Mini</span></h1>
+        <p>فكرة جهاز صغير مستقل يساعد على تنظيم كابل شحن الهاتف وتقليل الانثناء والشد عليه. المشروع حالياً بمرحلة التصميم والتجربة، وما زالت الآلية بحاجة إلى اختبار وتطوير.</p>
+        <div class="actions">
+          <a class="btn" href="#about" style="text-decoration:none">تعرّف على الفكرة</a>
+          <a class="btn secondary" href="#transparency" style="text-decoration:none">خطة الشفافية</a>
+        </div>
+      </div>
+      <div class="visual" role="img" aria-label="رسم توضيحي تخيلي لجهاز صغير لتنظيم كابل الشحن">
+        <div class="device"><div class="cable"></div></div>
+      </div>
+    </div>
+
+    <section id="about">
+      <h2 class="section-title">شنو المشكلة اللي نحاول نحلها؟</h2>
+      <div class="grid">
+        <div class="card"><h3>🔌 انثناء الكابل</h3><p>الثني المتكرر قرب رأس الشحن قد يساهم بتلف بعض الكابلات.</p></div>
+        <div class="card"><h3>↔️ حركة الكابل</h3><p>نريد تصميم مسار مرن يساعد على ترتيب حركة الكابل.</p></div>
+        <div class="card"><h3>🧪 اختبار الفكرة</h3><p>سنبدأ بنموذج بسيط ونقيس هل يقدم فائدة فعلية قبل تطويره.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">خطة تطوير المشروع</h2>
+      <div class="steps">
+        <div class="step"><span class="num">1</span><div><b>رسم التصميم</b><p>تحديد شكل الجهاز وأجزائه الأساسية.</p></div></div>
+        <div class="step"><span class="num">2</span><div><b>صنع نموذج أولي</b><p>استخدام مواد بسيطة لصنع نموذج غير كهربائي.</p></div></div>
+        <div class="step"><span class="num">3</span><div><b>التجربة والتحسين</b><p>اختبار سهولة الاستخدام ومقارنة التصميم بالحلول الموجودة.</p></div></div>
+        <div class="step"><span class="num">4</span><div><b>فحص الجِدّة</b><p>البحث عن المنتجات والبراءات المشابهة قبل التفكير بطلب براءة.</p></div></div>
+      </div>
+    </section>
+
+    <section id="transparency">
+      <h2 class="section-title">التمويل والشفافية</h2>
+      <div class="notice"><b>تنويه مهم:</b> هذه نسخة تعريفية تجريبية فقط. لا تستقبل الصفحة أي مدفوعات حالياً، ولا يوجد رابط تبرع أو حساب لسحب الأموال. لن تُطلب بيانات بنكية أو معلومات شخصية من الزوار. أي حملة تمويل مستقبلية لن تبدأ إلا بعد موافقة ومساعدة وليّ أمر وباستخدام وسيلة دفع قانونية وموثوقة.</div>
+      <div class="card" style="margin-top:14px"><h3>شلون راح نوضح المصاريف؟</h3><p>إذا أُطلقت حملة تمويل لاحقاً، سيتم نشر هدف واضح، وتحديثات عن المبالغ المستلمة والمصروفة، وإيصالات مناسبة مع إخفاء المعلومات الشخصية.</p></div>
+    </section>
+  </main>
+  <footer>© صفحة مشروع CableGuard Mini · نموذج أولي تعريفي غير مخصص لاستقبال الأموال. الفكرة قيد الدراسة ولا يوجد ادعاء بامتلاك براءة اختراع.</footer>
+</div>
+</body>
+</html>
